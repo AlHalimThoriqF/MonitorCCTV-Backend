@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# Database & Uploads
+*.db
+*.sqlite3
+uploads/
+faces/
+temp/
+
+# IDE
+.vscode/
+.idea/
